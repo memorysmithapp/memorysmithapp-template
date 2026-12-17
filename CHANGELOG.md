@@ -6,6 +6,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [0.6.0] - 2026-12-16
+
 ### Added
 
 - `scripts/setup-repo.sh` turns private vulnerability reporting on, and reports it already in place when it is, so a repository it sets up has the channel through which a report from outside opens a draft Security Advisory (#55). `README.md`, `PRD.md` RN-REP-001, `ARCHITECTURE.md` §4 and `AGENTS.md` §6 list it among the settings the script applies.
@@ -142,7 +144,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - `LICENSE` names `memorysmithapp` as the copyright holder (#6).
 - `ARCHITECTURE.md` records that the npm organisation `memorysmithapp` exists on the free plan, so a package published under `@memorysmithapp` declares `"publishConfig": { "access": "public" }`, a package never meant to be published declares `"private": true`, and publishing from CI goes through trusted publishing; ADR-006 and `SDLC.md` §10 point at it (#11).
 
-[unreleased]: https://github.com/memorysmithapp/memorysmithapp-template/compare/v0.5.4...HEAD
+[unreleased]: https://github.com/memorysmithapp/memorysmithapp-template/compare/v0.6.0...HEAD
+[0.6.0]: https://github.com/memorysmithapp/memorysmithapp-template/compare/v0.5.4...v0.6.0
 [0.5.4]: https://github.com/memorysmithapp/memorysmithapp-template/compare/v0.5.3...v0.5.4
 [0.5.3]: https://github.com/memorysmithapp/memorysmithapp-template/compare/v0.5.2...v0.5.3
 [0.5.2]: https://github.com/memorysmithapp/memorysmithapp-template/compare/v0.5.1...v0.5.2
